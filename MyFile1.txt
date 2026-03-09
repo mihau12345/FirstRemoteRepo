@@ -1,2 +1,3 @@
 First line.
+Fixiing a bug.
 Second file.
