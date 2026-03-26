@@ -1,4 +1,5 @@
 First line.
 Fixiing a bug.
 Second file.
+Third line.
 Implementing new feature...
