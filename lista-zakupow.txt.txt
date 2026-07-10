@@ -1,0 +1,4 @@
+chleb	3.50
+jajko	8.00
+maslo	5.50
+ryz	3.00
